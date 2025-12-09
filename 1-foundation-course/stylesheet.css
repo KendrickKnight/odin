@@ -1,4 +1,12 @@
-h1 {color:orangered; text-align: center;}
+h1 {
+    color:orangered; 
+    text-align: center;
+    background-color: darkgrey;
+}
+
+body {
+    background-color: floralwhite;
+}
 
 /* Exercise 2 */
 .ex2.odd {
