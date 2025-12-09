@@ -1,0 +1,21 @@
+h1 {color:orangered; text-align: center;}
+
+/* Exercise 2 */
+.ex2.odd {
+    background-color: rgb(255, 182, 193);
+    font-family: 'Verdana', 'Dejavu Sans', sans-serif;
+}
+
+p#ex2p2 {
+    color: rgb(0, 0, 255);
+    font-size: 36px;
+}
+
+p.ex2.p3 {
+    font-size: 24px;
+}
+
+p.ex2.p4 {
+    background-color: rgb(50, 205, 50);
+    font-size: 24px;
+}
