@@ -19,3 +19,38 @@ p.ex2.p4 {
     background-color: rgb(50, 205, 50);
     font-size: 24px;
 }
+
+/* Exercise 3 */
+.ex3 {
+    font-size: 28px;
+    font-family: Helvetica, 'Times New Roman', sans-serif;
+    margin: 3px;
+}
+
+#ex3btn1 {
+    background-color: black;
+    color: whitesmoke;
+}
+
+#ex3btn2 {
+    background-color: yellow;
+}
+
+/* Exercise 4 */
+.avatar.proportioned img {
+    width: 300px;
+    height: auto;
+}
+
+.avatar.distorted img {
+    width: 200px;
+    height: 400px;
+}
+
+/* Exercise 5 */
+.container p {
+    font-size: large;
+    text-align: center;
+    color: red;
+    background-color: yellow;
+}
