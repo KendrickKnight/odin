@@ -4,6 +4,12 @@ html, body {
   height: 100%;
 }
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
   font-family: Roboto, sans-serif;
   margin: 0;
@@ -67,3 +73,34 @@ button.cancel {
   border: 1px solid #ddd;
   color: royalblue;
 }
+
+.modal, .text-body {
+  display: flex;
+  justify-content: space-between;
+}
+
+.icon, .close-button {
+  flex-shrink: 0;
+}
+
+.modal {
+  padding: 16px;
+}
+
+.icon {
+  margin: 0 16px 0 0;
+}
+
+.text-body {
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.header {
+  font-size: 20px;
+  font-weight: bolder;
+  display: flex;
+  justify-content:space-between ;
+}
+
