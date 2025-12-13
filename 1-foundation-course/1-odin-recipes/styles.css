@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: antiquewhite;
+}
+
+h1 {
+    text-align: center;
+    margin: 10px auto;
+    padding: 10px auto;
+}
+
+ul {
+    margin: 0 auto;
+    padding: 10px auto;   
+}
+
+li {
+    width:fit-content;
+    font-size: larger;
+    margin: 5px auto;
+    padding: 5px;
+}
