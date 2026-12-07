@@ -2,10 +2,15 @@ import { useState } from 'react'
 
 import Greet from "./components/greetings"
 import Chungus from './components/chungus'
+import Propain from './components/propain'
 
 import './App.css'
 
 function App() {
+  function handleExplosion(){
+    alert("BOOOOOOM")
+  }
+
   return (
     <>
       <h1>Hello World!</h1>
@@ -32,6 +37,13 @@ function App() {
           <b>And <i>pictures</i></b> of scientists!
         </p>
       </div>
+
+      <Propain text='World' color='red' fontSize={15} />
+      <Propain text='Kendrick' color='yellow' fontSize={25} />
+      <Propain text='Knight' color='orange' fontSize={20} />
+      <Propain text='World' color='red' fontSize={15} handleClick={handleExplosion} />
+
+      <h3>lerolerolero</h3>
 
     </>
   )
